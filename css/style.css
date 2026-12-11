@@ -506,6 +506,10 @@ h2{
     border-radius: 30px;
     z-index: 1;
 }
+.--pop-up-no-line{
+    border: none;
+    border-radius: 0;
+}
 
 .container-links{
     background: re;

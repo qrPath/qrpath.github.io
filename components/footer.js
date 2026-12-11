@@ -21,7 +21,7 @@ root.innerHTML = `
     </div>
     
     <div class="links-group">
-        <a href="" class="a">original Marlon Siqueira</a>
+        <a href="https://qrpath.github.io/f/msq" class="a">original Marlon Siqueira</a>
     </div>
     
 </footer>
